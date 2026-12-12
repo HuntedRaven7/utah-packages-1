@@ -123,7 +123,7 @@
       "parity_note": "Imported from src.fedoraproject.org/rpms/mesa. The Fedora spec passes no `-Dvideo-codecs`, so the build is free-codecs-only: no H.264, H.265 or VC-1 hardware decode through the Gallium/VA-API frontends. negativo17's mesa builds the same source with the full codec list, which is the parity #230 tracks.",
       "recipe": "packages/mesa",
       "stage": 0,
-      "version": "26.2.1",
+      "version": "26.3.2",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/mesa.git"
     },
@@ -138,7 +138,7 @@
       "parity_note": "Imported from src.fedoraproject.org/rpms/mesa. The Fedora spec passes no `-Dvideo-codecs`, so the build is free-codecs-only: no H.264, H.265 or VC-1 hardware decode through the Gallium/VA-API frontends. negativo17's mesa builds the same source with the full codec list, which is the parity #230 tracks.",
       "recipe": "packages/mesa",
       "stage": 0,
-      "version": "26.2.1",
+      "version": "26.3.2",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/mesa.git"
     },
@@ -153,7 +153,7 @@
       "parity_note": "Imported from src.fedoraproject.org/rpms/mesa. The Fedora spec passes no `-Dvideo-codecs`, so the build is free-codecs-only: no H.264, H.265 or VC-1 hardware decode through the Gallium/VA-API frontends. negativo17's mesa builds the same source with the full codec list, which is the parity #230 tracks.",
       "recipe": "packages/mesa",
       "stage": 0,
-      "version": "26.2.1",
+      "version": "26.3.2",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/mesa.git"
     },
@@ -168,7 +168,7 @@
       "parity_note": "Imported from src.fedoraproject.org/rpms/mesa. The Fedora spec passes no `-Dvideo-codecs`, so the build is free-codecs-only: no H.264, H.265 or VC-1 hardware decode through the Gallium/VA-API frontends. negativo17's mesa builds the same source with the full codec list, which is the parity #230 tracks.",
       "recipe": "packages/mesa",
       "stage": 0,
-      "version": "26.2.1",
+      "version": "26.3.2",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/mesa.git"
     },
@@ -183,7 +183,7 @@
       "parity_note": "Imported from src.fedoraproject.org/rpms/mesa. The Fedora spec passes no `-Dvideo-codecs`, so the build is free-codecs-only: no H.264, H.265 or VC-1 hardware decode through the Gallium/VA-API frontends. negativo17's mesa builds the same source with the full codec list, which is the parity #230 tracks.",
       "recipe": "packages/mesa",
       "stage": 0,
-      "version": "26.2.1",
+      "version": "26.3.2",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/mesa.git"
     },
@@ -198,7 +198,7 @@
       "parity_note": "Imported from src.fedoraproject.org/rpms/mesa. The Fedora spec passes no `-Dvideo-codecs`, so the build is free-codecs-only: no H.264, H.265 or VC-1 hardware decode through the Gallium/VA-API frontends. negativo17's mesa builds the same source with the full codec list, which is the parity #230 tracks.",
       "recipe": "packages/mesa",
       "stage": 0,
-      "version": "26.2.1",
+      "version": "26.3.2",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/mesa.git"
     },
@@ -261,7 +261,7 @@
       "parity_note": null,
       "recipe": "packages/gstreamer1-plugins-bad-free",
       "stage": 4,
-      "version": "1.28.6",
+      "version": "1.28.10",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-bad-free.git"
     },
@@ -276,7 +276,7 @@
       "parity_note": null,
       "recipe": "packages/gstreamer1-plugins-bad-free",
       "stage": 4,
-      "version": "1.28.6",
+      "version": "1.28.10",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-bad-free.git"
     },
@@ -291,7 +291,7 @@
       "parity_note": null,
       "recipe": "packages/gstreamer1-plugins-good",
       "stage": 3,
-      "version": "1.28.9",
+      "version": "1.28.10",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-good.git"
     },
@@ -306,7 +306,7 @@
       "parity_note": null,
       "recipe": "packages/gstreamer1-plugins-base",
       "stage": 0,
-      "version": "1.28.9",
+      "version": "1.28.10",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-base.git"
     },
@@ -321,7 +321,7 @@
       "parity_note": null,
       "recipe": "packages/lame",
       "stage": 0,
-      "version": "4.0",
+      "version": "4.1",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/lame.git"
     },
@@ -336,7 +336,7 @@
       "parity_note": null,
       "recipe": "packages/lame",
       "stage": 0,
-      "version": "4.0",
+      "version": "4.1",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/lame.git"
     },
@@ -475,7 +475,7 @@
       "parity_note": null,
       "recipe": "packages/gstreamer1-plugins-bad-free",
       "stage": 4,
-      "version": "1.28.6",
+      "version": "1.28.10",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-bad-free.git"
     },
@@ -521,7 +521,7 @@
       "parity_note": null,
       "recipe": "packages/pipewire",
       "stage": 6,
-      "version": "1.6.11",
+      "version": "1.6.12",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/pipewire.git"
     },
@@ -536,7 +536,7 @@
       "parity_note": null,
       "recipe": "packages/pipewire",
       "stage": 6,
-      "version": "1.6.11",
+      "version": "1.6.12",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/pipewire.git"
     },
@@ -551,7 +551,7 @@
       "parity_note": null,
       "recipe": "packages/pipewire",
       "stage": 6,
-      "version": "1.6.11",
+      "version": "1.6.12",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/pipewire.git"
     },
@@ -566,7 +566,7 @@
       "parity_note": null,
       "recipe": "packages/pipewire",
       "stage": 6,
-      "version": "1.6.11",
+      "version": "1.6.12",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/pipewire.git"
     },
@@ -581,7 +581,7 @@
       "parity_note": null,
       "recipe": "packages/pipewire",
       "stage": 6,
-      "version": "1.6.11",
+      "version": "1.6.12",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/pipewire.git"
     },
@@ -596,7 +596,7 @@
       "parity_note": null,
       "recipe": "packages/wireplumber",
       "stage": 4,
-      "version": "0.5.19",
+      "version": "0.5.21",
       "nevra": null,
       "recipe_provenance": "https://src.fedoraproject.org/rpms/wireplumber.git"
     }
